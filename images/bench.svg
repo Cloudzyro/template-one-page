@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" role="img" aria-labelledby="t">
+  <title id="t">A long storage bench with a padded top in rust and cream ticking stripe</title>
+  <defs>
+    <pattern id="s" width="22" height="22" patternUnits="userSpaceOnUse">
+      <rect width="22" height="22" fill="#9a4630"/><rect width="5" height="22" fill="#b5614a"/><rect x="12" width="2" height="22" fill="#ecd7bd"/>
+    </pattern>
+    <linearGradient id="g" y1="0" y2="1"><stop offset="0" stop-color="#fff0dd" stop-opacity=".2"/><stop offset="1" stop-color="#3a140a" stop-opacity=".25"/></linearGradient>
+  </defs>
+  <rect width="400" height="480" fill="#eadbc8"/>
+  <rect y="372" width="400" height="108" fill="#cdb79c"/>
+  <ellipse cx="200" cy="392" rx="170" ry="11" fill="#3b2a18" opacity=".22"/>
+  <rect x="44" y="290" width="312" height="80" rx="6" fill="#3f4a46"/>
+  <rect x="58" y="304" width="136" height="52" rx="4" fill="none" stroke="#56635e" stroke-width="3"/>
+  <rect x="206" y="304" width="136" height="52" rx="4" fill="none" stroke="#56635e" stroke-width="3"/>
+  <circle cx="126" cy="330" r="5" fill="#c9a85a"/><circle cx="274" cy="330" r="5" fill="#c9a85a"/>
+  <path d="M38 286 C38 252 54 240 80 240 H320 C346 240 362 252 362 286 V294 H38 Z" fill="url(#s)"/>
+  <path d="M38 286 C38 252 54 240 80 240 H320 C346 240 362 252 362 286 V294 H38 Z" fill="url(#g)"/>
+  <path d="M38 290 H362" stroke="#6e2a1a" stroke-width="4"/>
+  <path d="M54 370 h18 v18 h-18z M328 370 h18 v18 h-18z" fill="#2c3331"/>
+</svg>

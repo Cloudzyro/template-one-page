@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="t">
+  <title id="t">A three-seat sofa with rolled arms, covered in deep teal velvet</title>
+  <defs>
+    <pattern id="v" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#22504c"/>
+      <path d="M0 12 Q6 7 12 12 T24 12" stroke="#28605b" stroke-width="4" fill="none"/>
+    </pattern>
+    <linearGradient id="sh" y1="0" y2="1"><stop offset="0" stop-color="#d6f0ea" stop-opacity=".16"/><stop offset="1" stop-color="#062220" stop-opacity=".3"/></linearGradient>
+    <linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="#3a2414"/><stop offset=".5" stop-color="#6b4224"/><stop offset="1" stop-color="#34200f"/></linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="#e4ddd2"/>
+  <rect y="372" width="800" height="108" fill="#cbbfae"/>
+  <ellipse cx="400" cy="396" rx="320" ry="14" fill="#3b2a18" opacity=".22"/>
+  <path d="M138 370 h22 l-4 26 h-14z M640 370 h22 l-4 26 h-14z M300 370 h18 l-2 22 h-14z M482 370 h18 l-2 22 h-14z" fill="url(#w)"/>
+  <path d="M150 300 V150 C150 118 176 104 208 104 H592 C624 104 650 118 650 150 V300 Z" fill="url(#v)"/>
+  <path d="M150 300 V150 C150 118 176 104 208 104 H592 C624 104 650 118 650 150 V300 Z" fill="url(#sh)"/>
+  <path d="M316 112 V292 M484 112 V292" stroke="#163a37" stroke-width="3" opacity=".6"/>
+  <rect x="150" y="262" width="500" height="60" fill="#163a37"/>
+  <g fill="url(#v)"><rect x="170" y="268" width="152" height="54" rx="14"/><rect x="324" y="268" width="152" height="54" rx="14"/><rect x="478" y="268" width="152" height="54" rx="14"/></g>
+  <g fill="url(#sh)"><rect x="170" y="268" width="152" height="54" rx="14"/><rect x="324" y="268" width="152" height="54" rx="14"/><rect x="478" y="268" width="152" height="54" rx="14"/></g>
+  <rect x="150" y="318" width="500" height="54" fill="url(#v)"/><rect x="150" y="318" width="500" height="54" fill="#062220" opacity=".2"/>
+  <path d="M96 250 C96 222 116 210 140 210 C164 210 184 224 184 250 V372 H100 Z" fill="url(#v)"/>
+  <path d="M96 250 C96 222 116 210 140 210 C164 210 184 224 184 250 V372 H100 Z" fill="#062220" opacity=".18"/>
+  <ellipse cx="140" cy="250" rx="38" ry="30" fill="none" stroke="#163a37" stroke-width="3" opacity=".7"/>
+  <path d="M616 250 C616 224 636 210 660 210 C684 210 704 222 704 250 V372 H616 Z" fill="url(#v)"/>
+  <path d="M616 250 C616 224 636 210 660 210 C684 210 704 222 704 250 V372 H616 Z" fill="#062220" opacity=".24"/>
+  <ellipse cx="660" cy="250" rx="38" ry="30" fill="none" stroke="#163a37" stroke-width="3" opacity=".7"/>
+  <path d="M100 372 H700" stroke="#123230" stroke-width="4"/>
+  <g transform="translate(560 214) rotate(-8)"><rect width="74" height="64" rx="10" fill="#d9cfbd"/><path d="M8 12 H66 M8 24 H66 M8 36 H66 M8 48 H66" stroke="#c4b79f" stroke-width="3"/></g>
+</svg>

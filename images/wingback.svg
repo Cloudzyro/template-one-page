@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 600" role="img" aria-labelledby="t">
+  <title id="t">A wingback armchair newly covered in ochre wool boucle, with three fabric swatches beside it</title>
+  <defs>
+    <pattern id="boucle" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#c48a2c"/>
+      <circle cx="3" cy="4" r="2.2" fill="#d29a3a"/>
+      <circle cx="10" cy="3" r="1.6" fill="#b47c24"/>
+      <circle cx="7" cy="10" r="2.4" fill="#d6a244"/>
+      <circle cx="12" cy="11" r="1.4" fill="#b17922"/>
+      <circle cx="1" cy="12" r="1.2" fill="#ca9031"/>
+    </pattern>
+    <linearGradient id="shadeL" x1="0" x2="1">
+      <stop offset="0" stop-color="#5a3a10" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#5a3a10" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shadeR" x1="1" x2="0">
+      <stop offset="0" stop-color="#5a3a10" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#5a3a10" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shadeTop" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff3d6" stop-opacity=".22"/>
+      <stop offset=".5" stop-color="#fff3d6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shadeSeat" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff3d6" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#5a3a10" stop-opacity=".22"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" x2="1">
+      <stop offset="0" stop-color="#4a2c18"/>
+      <stop offset=".45" stop-color="#7a4b2a"/>
+      <stop offset="1" stop-color="#3e2414"/>
+    </linearGradient>
+    <linearGradient id="wall" y1="0" y2="1">
+      <stop offset="0" stop-color="#e8decd"/>
+      <stop offset="1" stop-color="#ddd0bb"/>
+    </linearGradient>
+    <pattern id="herring" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#d9cfbd"/>
+      <path d="M0 16 L8 8 M8 8 L16 16 M0 8 L8 0 M8 0 L16 8" stroke="#c4b79f" stroke-width="2.2" fill="none"/>
+    </pattern>
+    <pattern id="stripe" width="18" height="18" patternUnits="userSpaceOnUse">
+      <rect width="18" height="18" fill="#9a4630"/>
+      <rect width="4" height="18" fill="#b8644a"/>
+      <rect x="9" width="1.5" height="18" fill="#e3c6a8"/>
+    </pattern>
+    <pattern id="velvet" width="20" height="20" patternUnits="userSpaceOnUse">
+      <rect width="20" height="20" fill="#24504d"/>
+      <path d="M0 10 Q5 6 10 10 T20 10" stroke="#2d5f5b" stroke-width="3" fill="none"/>
+    </pattern>
+    <clipPath id="panel"><rect x="0" y="0" width="640" height="600" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#panel)">
+    <rect width="640" height="600" fill="url(#wall)"/>
+    <!-- wainscot line and floor boards -->
+    <rect y="470" width="640" height="130" fill="#b89a74"/>
+    <rect y="470" width="640" height="6" fill="#a88a64"/>
+    <path d="M0 516 H640 M0 560 H640" stroke="#a5865f" stroke-width="2"/>
+    <path d="M120 476 V516 M300 476 V516 M520 476 V516 M60 516 V560 M240 516 V560 M430 516 V560 M600 516 V560 M150 560 V600 M370 560 V600" stroke="#a5865f" stroke-width="2"/>
+
+    <!-- floor shadow -->
+    <ellipse cx="270" cy="494" rx="176" ry="12" fill="#4a3018" opacity=".28"/>
+
+    <!-- legs -->
+    <path d="M118 446 h26 l-4 44 h-18 z" fill="url(#wood)"/>
+    <path d="M396 446 h26 l-4 44 h-18 z" fill="url(#wood)"/>
+    <rect x="114" y="486" width="34" height="6" rx="2" fill="#3a2212"/>
+    <rect x="392" y="486" width="34" height="6" rx="2" fill="#3a2212"/>
+
+    <!-- back -->
+    <path d="M170 300 V130 C170 92 216 72 270 72 C324 72 370 92 370 130 V300 Z" fill="url(#boucle)"/>
+    <path d="M170 300 V130 C170 92 216 72 270 72 C324 72 370 92 370 130 V300 Z" fill="url(#shadeTop)"/>
+    <!-- buttons and tufting -->
+    <g fill="#9c6a1c">
+      <circle cx="230" cy="150" r="5"/><circle cx="270" cy="140" r="5"/><circle cx="310" cy="150" r="5"/>
+      <circle cx="250" cy="200" r="5"/><circle cx="290" cy="200" r="5"/>
+      <circle cx="230" cy="250" r="5"/><circle cx="270" cy="250" r="5"/><circle cx="310" cy="250" r="5"/>
+    </g>
+    <g stroke="#a8721f" stroke-width="2" fill="none" opacity=".7">
+      <path d="M230 150 L250 200 L230 250 M270 140 L250 200 L270 250 L290 200 L270 140 M310 150 L290 200 L310 250"/>
+    </g>
+
+    <!-- wings -->
+    <path d="M170 140 C140 150 122 182 122 226 C122 262 132 290 150 310 L188 310 L188 150 Z" fill="url(#boucle)"/>
+    <path d="M170 140 C140 150 122 182 122 226 C122 262 132 290 150 310 L188 310 L188 150 Z" fill="url(#shadeL)"/>
+    <path d="M370 140 C400 150 418 182 418 226 C418 262 408 290 390 310 L352 310 L352 150 Z" fill="url(#boucle)"/>
+    <path d="M370 140 C400 150 418 182 418 226 C418 262 408 290 390 310 L352 310 L352 150 Z" fill="url(#shadeR)"/>
+
+    <path d="M188 150 V300 M352 150 V300" stroke="#94621a" stroke-width="3" opacity=".55"/>
+    <path d="M170 132 C170 92 216 72 270 72 C324 72 370 92 370 132" fill="none" stroke="#94621a" stroke-width="3" opacity=".55"/>
+    <!-- seat cushion -->
+    <path d="M176 318 C176 302 190 296 206 296 H334 C350 296 364 302 364 318 V350 H176 Z" fill="url(#boucle)"/>
+    <path d="M176 318 C176 302 190 296 206 296 H334 C350 296 364 302 364 318 V350 H176 Z" fill="url(#shadeSeat)"/>
+    <path d="M176 318 C176 302 190 296 206 296 H334 C350 296 364 302 364 318 V350 H176 Z" fill="none" stroke="#94621a" stroke-width="3" opacity=".6"/>
+    <rect x="176" y="346" width="188" height="8" fill="#5a3a10" opacity=".25"/>
+
+    <!-- rolled arms -->
+    <path d="M110 318 C110 296 128 286 150 286 C172 286 192 298 192 320 V440 H112 Z" fill="url(#boucle)"/>
+    <path d="M110 318 C110 296 128 286 150 286 C172 286 192 298 192 320 V440 H112 Z" fill="url(#shadeL)"/>
+    <ellipse cx="151" cy="318" rx="34" ry="28" fill="none" stroke="#a8721f" stroke-width="2.5" opacity=".75"/>
+    <path d="M348 320 C348 298 368 286 390 286 C412 286 430 296 430 318 V440 H348 Z" fill="url(#boucle)"/>
+    <path d="M348 320 C348 298 368 286 390 286 C412 286 430 296 430 318 V440 H348 Z" fill="url(#shadeR)"/>
+    <ellipse cx="389" cy="318" rx="34" ry="28" fill="none" stroke="#a8721f" stroke-width="2.5" opacity=".75"/>
+
+    <!-- front rail -->
+    <rect x="190" y="350" width="160" height="90" fill="url(#boucle)"/>
+    <rect x="190" y="350" width="160" height="90" fill="#5a3a10" opacity=".14"/>
+    <path d="M192 350 V440 M348 350 V440" stroke="#94621a" stroke-width="3" opacity=".55"/>
+    <path d="M112 440 H430" stroke="#8f5f18" stroke-width="4"/>
+    <!-- brass nailhead trim -->
+    <g fill="#d9b96a" stroke="#8a6a26" stroke-width=".8">
+      <circle cx="122" cy="432" r="3"/><circle cx="134" cy="432" r="3"/><circle cx="146" cy="432" r="3"/><circle cx="158" cy="432" r="3"/><circle cx="170" cy="432" r="3"/><circle cx="182" cy="432" r="3"/>
+      <circle cx="198" cy="432" r="3"/><circle cx="210" cy="432" r="3"/><circle cx="222" cy="432" r="3"/><circle cx="234" cy="432" r="3"/><circle cx="246" cy="432" r="3"/><circle cx="258" cy="432" r="3"/><circle cx="270" cy="432" r="3"/><circle cx="282" cy="432" r="3"/><circle cx="294" cy="432" r="3"/><circle cx="306" cy="432" r="3"/><circle cx="318" cy="432" r="3"/><circle cx="330" cy="432" r="3"/><circle cx="342" cy="432" r="3"/>
+      <circle cx="358" cy="432" r="3"/><circle cx="370" cy="432" r="3"/><circle cx="382" cy="432" r="3"/><circle cx="394" cy="432" r="3"/><circle cx="406" cy="432" r="3"/><circle cx="418" cy="432" r="3"/>
+    </g>
+
+    <!-- swatch fan on a small stool -->
+    <g transform="translate(470 330)">
+      <rect x="-6" y="118" width="132" height="14" rx="4" fill="#6b4226"/>
+      <path d="M8 132 h12 l-4 30 h-6 z M100 132 h12 l-2 30 h-6 z" fill="#5a361e"/>
+      <g transform="rotate(-14 60 116)">
+        <path d="M14 14 H106 V104 l-6 6 -6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -4 -4 Z" fill="url(#velvet)"/>
+      </g>
+      <g transform="rotate(-3 60 116)">
+        <path d="M14 18 H106 V108 l-6 6 -6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -4 -4 Z" fill="url(#herring)"/>
+      </g>
+      <g transform="rotate(9 60 116)">
+        <path d="M14 22 H106 V112 l-6 6 -6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -6 -6 -6 6 -4 -4 Z" fill="url(#stripe)"/>
+        <rect x="22" y="30" width="34" height="10" rx="2" fill="#f4ead8" opacity=".92"/>
+      </g>
+    </g>
+
+    <!-- tape measure on the floor -->
+    <g transform="translate(486 520)">
+      <circle r="22" fill="#2f2b26"/>
+      <circle r="8" fill="#55504a"/>
+      <path d="M20 8 H96 V20 H18 Z" fill="#e2c25a"/>
+      <path d="M30 8 V14 M40 8 V12 M50 8 V14 M60 8 V12 M70 8 V14 M80 8 V12 M90 8 V14" stroke="#2f2b26" stroke-width="1.4"/>
+    </g>
+  </g>
+</svg>

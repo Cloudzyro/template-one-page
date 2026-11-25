@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" role="img" aria-labelledby="t">
+  <title id="t">An oak dining chair with a new drop-in seat in oatmeal herringbone linen</title>
+  <defs>
+    <pattern id="h" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#dcd2c0"/>
+      <path d="M0 16 L8 8 L16 16 M0 8 L8 0 L16 8" stroke="#c3b69e" stroke-width="2.4" fill="none"/>
+    </pattern>
+    <linearGradient id="o" x1="0" x2="1"><stop offset="0" stop-color="#8a5a2e"/><stop offset=".5" stop-color="#b07a44"/><stop offset="1" stop-color="#7e5128"/></linearGradient>
+  </defs>
+  <rect width="400" height="480" fill="#d7e0dc"/>
+  <rect y="396" width="400" height="84" fill="#b9c4bf"/>
+  <ellipse cx="200" cy="416" rx="130" ry="10" fill="#22302b" opacity=".2"/>
+  <rect x="104" y="70" width="18" height="340" rx="5" fill="url(#o)"/>
+  <rect x="278" y="70" width="18" height="340" rx="5" fill="url(#o)"/>
+  <rect x="112" y="96" width="176" height="22" rx="6" fill="url(#o)"/>
+  <rect x="112" y="150" width="176" height="14" rx="5" fill="url(#o)"/>
+  <rect x="154" y="164" width="12" height="70" fill="#9a6838"/><rect x="194" y="164" width="12" height="70" fill="#9a6838"/><rect x="234" y="164" width="12" height="70" fill="#9a6838"/>
+  <path d="M92 248 C92 236 100 230 112 230 H288 C300 230 308 236 308 248 V266 H92 Z" fill="url(#h)"/>
+  <path d="M92 248 C92 236 100 230 112 230 H288 C300 230 308 236 308 248 V266 H92 Z" fill="none" stroke="#a89878" stroke-width="2"/>
+  <rect x="96" y="266" width="208" height="20" rx="4" fill="url(#o)"/>
+  <rect x="110" y="286" width="16" height="124" rx="5" fill="url(#o)"/>
+  <rect x="274" y="286" width="16" height="124" rx="5" fill="url(#o)"/>
+  <rect x="122" y="350" width="156" height="8" rx="3" fill="#8f5f32"/>
+</svg>

@@ -29,8 +29,8 @@ There's nothing to build. The files in this folder are the site.
 
 - **Text, prices, hours and address:** all in `index.html`, section by section, in the order they appear. The business details for search engines are in the `application/ld+json` block in the `<head>`.
 - **Quote form:** set `data-endpoint` on the `<form class="quote-form">` tag to your form service's address (Formspree, Basin, a Supabase function or similar). It receives a normal form POST. Left empty, the form opens the visitor's email app with their message filled in, addressed to `data-email`.
-- **Colors and fonts:** the variables at the top of `styles.css`. The accent is `--accent`; the swatch colors are `--ochre`, `--teal`, `--linen` and `--rust`. Fonts are in `fonts/` (SIL Open Font License, see the `OFL-*.txt` files); swap the `@font-face` rules to use others.
-- **Pictures:** the SVGs in `images/`. Replace them with your own photos (keep the `alt` text accurate) or edit the colors inside them.
+- **Colours and fonts:** the variables at the top of `styles.css`. The accent is `--accent`; the swatch colours are `--ochre`, `--teal`, `--linen` and `--rust`. Fonts are in `fonts/` (SIL Open Font License, see the `OFL-*.txt` files); swap the `@font-face` rules to use others.
+- **Pictures:** the SVGs in `images/`. Replace them with your own photos (keep the `alt` text accurate) or edit the colours inside them.
 - **Your address on the web:** replace `https://www.hollisandrye.example/` in `index.html` (canonical and Open Graph tags), `robots.txt` and `sitemap.xml`. Replace `images/og.png` (1200x630) for social cards.
 
 ## Deploy

@@ -18,7 +18,7 @@ None of: gradients, glows, gradient text, emoji, uppercase tracked labels, pill 
 
 - Product: a one page site for a two-person upholstery workshop that wants quote requests from photos
 - Character: patient, tactile, a little dry
-- World: the workshop bench, fabric swatch books, brass nailheads, an old feed store with a green door
+- World: the workshop bench, fabric swatch books, brass nailheads, an old corn store with a green door
 - Moments: the ochre boucle wingback in the hero and the three finished pieces in Recent work, each in its real fabric
 - Signature: a fabric swatch chip with pinked edges, used for the logo mark and every fabric caption, nowhere else
 
@@ -35,3 +35,5 @@ None of: gradients, glows, gradient text, emoji, uppercase tracked labels, pill 
 
 - screenshot-2: Recent work (sofa, dining chair and bench with fabric captions)
 - screenshot-3: How it works, with the price guide starting below
+
+UK rewrite (17 December 2026): Thornbury, South Gloucestershire; prices in pounds including VAT, fabric in metres, UK phone and postcode, UK spelling (labour, colour, autumn).
